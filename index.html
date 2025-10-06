@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Based Text Encryption Tool</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Text Encryption Tool</h1>
+        
+        <label for="plaintext">Enter Plain Text:</label>
+        <textarea id="plaintext" rows="4" cols="50" placeholder="Type your message here..."></textarea>
+        
+        <label for="algorithm">Select Encryption Algorithm:</label>
+        <select id="algorithm">
+            <option value="">-- Choose an algorithm --</option>
+            <option value="caesar">Caesar Cipher (Shift 3)</option>
+            <option value="aes">AES (Enter passphrase when prompted)</option>
+            <option value="base64">Base64 Encoding</option>
+        </select>
+        
+        <button id="encryptBtn">Encrypt</button>
+        
+        <label for="ciphertext">Encrypted Text (Ciphertext):</label>
+        <textarea id="ciphertext" rows="4" cols="50" readonly placeholder="Encrypted output will appear here..."></textarea>
+        
+        <div id="error" class="error"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
