@@ -19,6 +19,20 @@ h1 {
     color: #333;
 }
 
+.form-section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+.form-section h2 {
+    color: #4CAF50;
+    text-align: center;
+    margin-top: 0;
+}
+
 label {
     display: block;
     margin: 10px 0 5px;
@@ -54,6 +68,6 @@ button:hover {
     display: none;
 }
 
-#ciphertext {
+#ciphertext, #plaintextDecrypt {
     background-color: #f9f9f9;
 }
